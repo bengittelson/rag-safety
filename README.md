@@ -1,6 +1,7 @@
 # RAG Makes Command-R Less Safe
 
 *Ben Gittelson — CSCI E-222 Foundations of Large Language Models, Harvard Extension School, Spring 2026*
+
 *Video presentation: https://youtu.be/-HU0v8kTLl4?si=MpBgUj5M744N0lXP*
 
 ## Introduction and Problem Statement
